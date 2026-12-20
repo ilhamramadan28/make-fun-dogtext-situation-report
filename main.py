@@ -2,8 +2,8 @@ import os
 
 LINE = (
     "situation report: mailman repelled, left shoe deceased, cat has "
-    "unionized, bladder at 94%. requesting cheese and a lawyer who asks "
-    "no follow-ups"
+    "unionized, bladder 94%. requesting cheese, walkies, and a lawyer "
+    "who asks no follow-ups"
 )
 
 
