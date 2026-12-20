@@ -9,7 +9,7 @@ Entry for the make.fun bounty [Funniest Text Your Dog Would Send You](https://ma
 `main.py` (pure Python standard library) writes one dog text of at most
 160 characters to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`):
 
-> situation report: mailman repelled, left shoe deceased, cat has unionized, bladder 94%. requesting cheese, walkies, and a lawyer who asks no follow-ups
+> hooman. fridge opened three rooms away. i teleported. cheese tax is due now, or i will sigh at the wall until you feel guilty in your bones.
 
 Run it with:
 
